@@ -1,21 +1,39 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
+    "name": "자이코끼리부동산",
+    "ceo": "정채윤",
     "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
-    "bizNo": "",
-    "address": "",
-    "kakao": "",
+    "phone": "031-372-7677",
+    "mobile": "010-2397-5814",
+    "regNo": "41271-2026-00023",
+    "bizNo": "602-56-00953",
+    "address": "경기 안산시 상록구 해양1로 199 P동 125호",
+    "kakao": "http://pf.kakao.com/_ZVxlfX/chat",
     "slogan": "",
     "callMobile": true,
-    "logo": "",
-    "photo": ""
+    "logo": "KakaoTalk_20260518_105700191.png",
+    "photo": "20260612_200544.png"
   },
-  "area": "",
+  "area": "사동자이",
   "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "regions": [
+    {
+      "code": "41271",
+      "name": "경기 안산시 상록구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "사동",
+      "code": "41271",
+      "dongs": [
+        "사동"
+      ]
+    }
+  ],
+  "news": {
+    "extra": [
+      "그랑시티자이"
+    ]
+  }
 }
